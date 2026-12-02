@@ -28,6 +28,6 @@ Q122873030		SHARE	Survey of Health, Ageing and Retirement in Europe	https://shar
 Q30294972	00pwncn89	BBMRI	pan-European Biobanking and Biomolecular Resources Research Infrastructure	https://www.bbmri-eric.eu	member	https://www.bbmri-eric.eu/national-nodes	Biobank
 Q2986825	03wp25384	CLARIN	pan-European Common Language Resources and Technology Infrastructure	https://www.clarin.eu	member	https://www.clarin.eu/content/national-consortia	CLARIN-D (Q15790749) -> DARIAH-DE (Q55520740)
 Q83006305	05bz2z050	Euro-Argo		http://www.euro-argo.eu	member	https://www.euro-argo.eu/About-us/Members/Members-list	
-Q113551491	05d78xc36	Euro-BioImaging		https://www.eurobioimaging.eu	not member	https://www.eurobioimaging.eu/our-nodes	Hosted at EMBL in Heidelberg, coop. w/ NFDI4BIOIMAGE, e.g., Galaxy -> EOSC
+Q113551491	05d78xc36	Euro-BioImaging	EuBI	https://www.eurobioimaging.eu	not member	https://www.eurobioimaging.eu/our-nodes	Hosted at EMBL in Heidelberg, coop. w/ NFDI4BIOIMAGE, e.g., Galaxy -> EOSC
 Q30267344	00vawn972	INFRAFRONTIER		https://infrafrontier.eu	member	https://www.infrafrontier.eu/about-us/infrafrontier-partners	Phenotyping model systems
 Q116991385	04c04g438	LifeWatch		http://www.lifewatch.eu	not member	https://www.lifewatch.eu/organisation-governance	Biodiversity -> NFDI4Biodiversity?
